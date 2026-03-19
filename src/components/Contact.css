@@ -1,0 +1,51 @@
+.contact-section {
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-desc {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+  margin-bottom: 4rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  width: 80px;
+}
+
+.contact-value {
+  color: var(--accent-color);
+  font-size: 1.05rem;
+}
+
+.contact-footer {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.9rem;
+}
+
+.contact-footer p {
+  margin-bottom: 0.5rem;
+}
