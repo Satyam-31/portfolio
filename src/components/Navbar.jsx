@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="container nav-container">
         <a href="#hero" className="logo">
-          PSD<span>.</span>
+          SP<span>.</span>
         </a>
         <ul className="nav-links">
           <li><a href="#about">About</a></li>

@@ -27,7 +27,7 @@ const Contact = () => {
 
         <div className="contact-footer">
           <p>Designed and Built with React & Vanilla CSS</p>
-          <p>&copy; {new Date().getFullYear()} Pandey Satyam Dhiraj</p>
+          <p>&copy; {new Date().getFullYear()} Satyam Pandey</p>
         </div>
       </div>
     </section>

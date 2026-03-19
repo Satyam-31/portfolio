@@ -7,7 +7,7 @@ const Hero = () => {
       <div className="container hero-container">
         <div className="hero-content">
           <p className="greeting">Hi, my name is</p>
-          <h1 className="name">Pandey Satyam Dhiraj.</h1>
+          <h1 className="name">Satyam Pandey.</h1>
           <h2 className="title">I bridge the gap between Physics & Data.</h2>
           
           <p className="summary">
@@ -21,6 +21,9 @@ const Hero = () => {
             <a href="#projects" className="btn btn-primary">Check out my work</a>
             <a href="#contact" className="btn btn-outline">Get in touch</a>
           </div>
+        </div>
+        <div className="hero-image-container">
+          <img src="/portfolio/profile.png" alt="Satyam Pandey" className="hero-image" />
         </div>
       </div>
     </section>

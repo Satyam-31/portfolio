@@ -16,10 +16,6 @@ const Skills = () => {
       skills: ["ReactJs", "VScode", "Github"]
     },
     {
-      title: "Cloud & Databases",
-      skills: ["MongoDB", "Firebase", "MySQL"]
-    },
-    {
       title: "Areas of Interest",
       skills: ["Quantum Optics", "Quantum Computation", "Data Science", "Machine Learning"]
     }
